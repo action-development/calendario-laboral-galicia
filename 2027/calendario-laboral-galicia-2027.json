@@ -1,0 +1,8533 @@
+{
+ "ano": 2027,
+ "licencia": "CC BY-SA 4.0",
+ "fuente": "Diario Oficial de Galicia y Abert@s (Xunta de Galicia)",
+ "elaboracion": "Action Development, https://actiondev.es/galicia/calendario-laboral",
+ "festivos_comunes": [
+  {
+   "fecha": "2027-01-01",
+   "nombre": "Año Nuevo",
+   "ambito": "España"
+  },
+  {
+   "fecha": "2027-01-06",
+   "nombre": "Epifanía del Señor",
+   "ambito": "España"
+  },
+  {
+   "fecha": "2027-03-19",
+   "nombre": "San José",
+   "ambito": "Galicia"
+  },
+  {
+   "fecha": "2027-03-25",
+   "nombre": "Jueves Santo",
+   "ambito": "Galicia"
+  },
+  {
+   "fecha": "2027-03-26",
+   "nombre": "Viernes Santo",
+   "ambito": "España"
+  },
+  {
+   "fecha": "2027-05-01",
+   "nombre": "Fiesta del Trabajo",
+   "ambito": "España"
+  },
+  {
+   "fecha": "2027-05-17",
+   "nombre": "Día de las Letras Gallegas",
+   "ambito": "Galicia"
+  },
+  {
+   "fecha": "2027-10-12",
+   "nombre": "Fiesta Nacional de España",
+   "ambito": "España"
+  },
+  {
+   "fecha": "2027-11-01",
+   "nombre": "Todos los Santos",
+   "ambito": "España"
+  },
+  {
+   "fecha": "2027-12-06",
+   "nombre": "Día de la Constitución",
+   "ambito": "España"
+  },
+  {
+   "fecha": "2027-12-08",
+   "nombre": "Inmaculada Concepción",
+   "ambito": "España"
+  },
+  {
+   "fecha": "2027-12-25",
+   "nombre": "Navidad",
+   "ambito": "España"
+  }
+ ],
+ "apertura_comercio": [
+  "2027-01-03",
+  "2027-01-10",
+  "2027-03-25",
+  "2027-06-27",
+  "2027-10-31",
+  "2027-11-28",
+  "2027-12-05",
+  "2027-12-12",
+  "2027-12-19",
+  "2027-12-26"
+ ],
+ "concellos": [
+  {
+   "concello": "A Arnoia",
+   "provincia": "Ourense",
+   "codigo_ine": "32003",
+   "festivos_locales": [
+    {
+     "fecha": "2027-01-15",
+     "nombre": "San Amaro"
+    },
+    {
+     "fecha": "2027-07-30",
+     "nombre": "Fiesta del Pimiento"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Baña",
+   "provincia": "A Coruña",
+   "codigo_ine": "15007",
+   "festivos_locales": [
+    {
+     "fecha": "2027-01-22",
+     "nombre": "San Vicente"
+    },
+    {
+     "fecha": "2027-09-09",
+     "nombre": "Virgen de los Dolores"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Bola",
+   "provincia": "Ourense",
+   "codigo_ine": "32014",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-05-03",
+     "nombre": "Santa Cruz en Veiga"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Cañiza",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36009",
+   "festivos_locales": [
+    {
+     "fecha": "2027-09-21",
+     "nombre": "Romería de Peña de Francia"
+    },
+    {
+     "fecha": "2027-10-15",
+     "nombre": "Santa Teresa"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Capela",
+   "provincia": "A Coruña",
+   "codigo_ine": "15018",
+   "festivos_locales": [
+    {
+     "fecha": "2027-08-05",
+     "nombre": "Fiestas patronales de A Capela"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "Fiesta de Santa María de Cabalar"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Coruña",
+   "provincia": "A Coruña",
+   "codigo_ine": "15030",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "Festividad de San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Estrada",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36017",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-24",
+     "nombre": "Fiesta local"
+    },
+    {
+     "fecha": "2027-06-25",
+     "nombre": "Fiestas patronales de San Paio"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Fonsagrada",
+   "provincia": "Lugo",
+   "codigo_ine": "27018",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-13",
+     "nombre": "Fiestas patronales de A Fonsagrada"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Guarda",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36023",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Virgen del Carmen"
+    },
+    {
+     "fecha": "2027-09-23",
+     "nombre": "Santa Tecla"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Gudiña",
+   "provincia": "Ourense",
+   "codigo_ine": "32034",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-25",
+     "nombre": "Beato Sebastián de Aparicio"
+    },
+    {
+     "fecha": "2027-08-24",
+     "nombre": "San Bartolomé"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Illa de Arousa",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36901",
+   "festivos_locales": [
+    {
+     "fecha": "2027-01-07",
+     "nombre": "Día de San Julián"
+    },
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Lama",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36025",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-27",
+     "nombre": "San Joaquín y Santa Ana"
+    },
+    {
+     "fecha": "2027-08-05",
+     "nombre": "Fiesta de las Ermitas"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Laracha",
+   "provincia": "A Coruña",
+   "codigo_ine": "15041",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Virgen de los Milagros de Caión"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Merca",
+   "provincia": "Ourense",
+   "codigo_ine": "32047",
+   "festivos_locales": [
+    {
+     "fecha": "2027-05-24",
+     "nombre": "Fiesta del Espíritu Santo"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Mezquita",
+   "provincia": "Ourense",
+   "codigo_ine": "32048",
+   "festivos_locales": [
+    {
+     "fecha": "2027-08-05",
+     "nombre": "Virgen de las Nieves"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Pastoriza",
+   "provincia": "Lugo",
+   "codigo_ine": "27044",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-10-18",
+     "nombre": "San Lucas"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Peroxa",
+   "provincia": "Ourense",
+   "codigo_ine": "32059",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Pobra de Trives",
+   "provincia": "Ourense",
+   "codigo_ine": "32063",
+   "festivos_locales": [
+    {
+     "fecha": "2027-08-24",
+     "nombre": "San Bartolomé"
+    },
+    {
+     "fecha": "2027-09-14",
+     "nombre": "Santo Cristo de la Misericordia"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Pobra do Brollón",
+   "provincia": "Lugo",
+   "codigo_ine": "27047",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-27",
+     "nombre": "San Victorio"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Pobra do Caramiñal",
+   "provincia": "A Coruña",
+   "codigo_ine": "15067",
+   "festivos_locales": [
+    {
+     "fecha": "2027-08-16",
+     "nombre": "Lunes del Carmen de los Pincheiros"
+    },
+    {
+     "fecha": "2027-09-20",
+     "nombre": "Lunes del Nazareno"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Pontenova",
+   "provincia": "Lugo",
+   "codigo_ine": "27048",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-10-04",
+     "nombre": "Lunes de las Ferias"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Rúa",
+   "provincia": "Ourense",
+   "codigo_ine": "32072",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-14",
+     "nombre": "Fiesta local"
+    },
+    {
+     "fecha": "2027-08-23",
+     "nombre": "Fiesta local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Teixeira",
+   "provincia": "Ourense",
+   "codigo_ine": "32080",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-18",
+     "nombre": "Fiesta local"
+    },
+    {
+     "fecha": "2027-05-18",
+     "nombre": "Fiesta local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "A Veiga",
+   "provincia": "Ourense",
+   "codigo_ine": "32083",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Fiesta local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Abadín",
+   "provincia": "Lugo",
+   "codigo_ine": "27001",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-27",
+     "nombre": "San Cosme de la Montaña"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Abegondo",
+   "provincia": "A Coruña",
+   "codigo_ine": "15001",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Agolada",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36020",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-29",
+     "nombre": "Fiesta local"
+    },
+    {
+     "fecha": "2027-06-30",
+     "nombre": "Fiesta local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Alfoz",
+   "provincia": "Lugo",
+   "codigo_ine": "27002",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-02",
+     "nombre": "Fiesta de los Chóferes"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Allariz",
+   "provincia": "Ourense",
+   "codigo_ine": "32001",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-05-28",
+     "nombre": "Viernes, fiesta del Buey"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Ames",
+   "provincia": "A Coruña",
+   "codigo_ine": "15002",
+   "festivos_locales": [
+    {
+     "fecha": "2027-05-06",
+     "nombre": "La Ascensión"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Amoeiro",
+   "provincia": "Ourense",
+   "codigo_ine": "32002",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Antas de Ulla",
+   "provincia": "Lugo",
+   "codigo_ine": "27003",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    },
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Virgen de los Remedios"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Aranga",
+   "provincia": "A Coruña",
+   "codigo_ine": "15003",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-05-03",
+     "nombre": "Fiesta de Santa Cruz"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Arbo",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36001",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-03",
+     "nombre": "San Blas"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Ares",
+   "provincia": "A Coruña",
+   "codigo_ine": "15004",
+   "festivos_locales": [
+    {
+     "fecha": "2027-05-18",
+     "nombre": "Voto de Chanteiro"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Arteixo",
+   "provincia": "A Coruña",
+   "codigo_ine": "15005",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-26",
+     "nombre": "Fiesta patronal Santiago Apóstol"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Arzúa",
+   "provincia": "A Coruña",
+   "codigo_ine": "15006",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    },
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Virgen del Carmen"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "As Neves",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36034",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-29",
+     "nombre": "Festividad de Santa Marta"
+    },
+    {
+     "fecha": "2027-08-05",
+     "nombre": "Festividad de Nuestra Señora de las Nieves"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "As Nogais",
+   "provincia": "Lugo",
+   "codigo_ine": "27037",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-30",
+     "nombre": "Fiesta del Emigrante de As Nogais"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "As Pontes de García Rodríguez",
+   "provincia": "A Coruña",
+   "codigo_ine": "15070",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-19",
+     "nombre": "Fiesta del Carmen"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "As Somozas",
+   "provincia": "A Coruña",
+   "codigo_ine": "15081",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-23",
+     "nombre": "Fiesta local de As Somozas"
+    },
+    {
+     "fecha": "2027-07-26",
+     "nombre": "Fiesta local de As Somozas"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Avión",
+   "provincia": "Ourense",
+   "codigo_ine": "32004",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-09",
+     "nombre": "Lunes de San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Baiona",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36003",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Día de la festividad de la Virgen del Carmen"
+    },
+    {
+     "fecha": "2027-09-27",
+     "nombre": "Festividad de San Cosme y San Damián"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Baleira",
+   "provincia": "Lugo",
+   "codigo_ine": "27004",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-12",
+     "nombre": "San Cristóbal"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Baltar",
+   "provincia": "Ourense",
+   "codigo_ine": "32005",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-05-06",
+     "nombre": "Fiesta local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Bande",
+   "provincia": "Ourense",
+   "codigo_ine": "32006",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-23",
+     "nombre": "Fiestas de San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Baños de Molgas",
+   "provincia": "Ourense",
+   "codigo_ine": "32007",
+   "festivos_locales": [
+    {
+     "fecha": "2027-08-06",
+     "nombre": "San Salvador"
+    },
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Virgen de los Milagros"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Baralla",
+   "provincia": "Lugo",
+   "codigo_ine": "27901",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-27",
+     "nombre": "Fiestas de San Victorio"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Barbadás",
+   "provincia": "Ourense",
+   "codigo_ine": "32008",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Barreiros",
+   "provincia": "Lugo",
+   "codigo_ine": "27005",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-24",
+     "nombre": "San Bartolo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Barro",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36002",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-18",
+     "nombre": "Fiesta del Vino"
+    },
+    {
+     "fecha": "2027-10-01",
+     "nombre": "Romería de San Breixo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Beade",
+   "provincia": "Ourense",
+   "codigo_ine": "32010",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-02",
+     "nombre": "Santa Isabel"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Beariz",
+   "provincia": "Ourense",
+   "codigo_ine": "32011",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-08",
+     "nombre": "Lunes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Becerreá",
+   "provincia": "Lugo",
+   "codigo_ine": "27006",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    },
+    {
+     "fecha": "2027-09-14",
+     "nombre": "Santo Ecce Homo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Begonte",
+   "provincia": "Lugo",
+   "codigo_ine": "27007",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-28",
+     "nombre": "San Pedro"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Bergondo",
+   "provincia": "A Coruña",
+   "codigo_ine": "15008",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "Fiesta local de Bergondo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Betanzos",
+   "provincia": "A Coruña",
+   "codigo_ine": "15009",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Boborás",
+   "provincia": "Ourense",
+   "codigo_ine": "32013",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-24",
+     "nombre": "San Bartolomé"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Boimorto",
+   "provincia": "A Coruña",
+   "codigo_ine": "15010",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-06",
+     "nombre": "Lunes del Rosario"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Boiro",
+   "provincia": "A Coruña",
+   "codigo_ine": "15011",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Festividad del Carmen"
+    },
+    {
+     "fecha": "2027-08-31",
+     "nombre": "Festividad de San Ramón"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Boqueixón",
+   "provincia": "A Coruña",
+   "codigo_ine": "15012",
+   "festivos_locales": [
+    {
+     "fecha": "2027-01-22",
+     "nombre": "San Vicente"
+    },
+    {
+     "fecha": "2027-05-06",
+     "nombre": "Día de la Ascensión"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Bóveda",
+   "provincia": "Lugo",
+   "codigo_ine": "27008",
+   "festivos_locales": [
+    {
+     "fecha": "2027-09-01",
+     "nombre": "San Gil"
+    },
+    {
+     "fecha": "2027-09-15",
+     "nombre": "Divino Ecce-Homo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Brión",
+   "provincia": "A Coruña",
+   "codigo_ine": "15013",
+   "festivos_locales": [
+    {
+     "fecha": "2027-05-06",
+     "nombre": "Día de la Ascensión"
+    },
+    {
+     "fecha": "2027-09-27",
+     "nombre": "Santa Minia"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Bueu",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36004",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Día de la festividad de la Virgen del Carmen"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "Festividad de San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Burela",
+   "provincia": "Lugo",
+   "codigo_ine": "27902",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-07",
+     "nombre": "Lunes de las fiestas patronales"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Cabana de Bergantiños",
+   "provincia": "A Coruña",
+   "codigo_ine": "15014",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Cabanas",
+   "provincia": "A Coruña",
+   "codigo_ine": "15015",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Caldas de Reis",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36005",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-24",
+     "nombre": "Fiesta local"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "Fiesta local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Calvos de Randín",
+   "provincia": "Ourense",
+   "codigo_ine": "32016",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-02",
+     "nombre": "Fiesta local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Camariñas",
+   "provincia": "A Coruña",
+   "codigo_ine": "15016",
+   "festivos_locales": [
+    {
+     "fecha": "2027-04-23",
+     "nombre": "San Jorge"
+    },
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Virgen del Carmen"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Cambados",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36006",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Festividad de la Virgen del Carmen"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Cambre",
+   "provincia": "A Coruña",
+   "codigo_ine": "15017",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Campo Lameiro",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36007",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-14",
+     "nombre": "San Antonio"
+    },
+    {
+     "fecha": "2027-09-29",
+     "nombre": "San Miguel"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Cangas",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36008",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Viernes del Carmen"
+    },
+    {
+     "fecha": "2027-08-30",
+     "nombre": "Lunes del Cristo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Carballeda de Avia",
+   "provincia": "Ourense",
+   "codigo_ine": "32018",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-05-18",
+     "nombre": "Lodairo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Carballeda de Valdeorras",
+   "provincia": "Ourense",
+   "codigo_ine": "32017",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-04-05",
+     "nombre": "Nuestra Señora de la Encarnación"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Carballedo",
+   "provincia": "Lugo",
+   "codigo_ine": "27009",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-26",
+     "nombre": "Festivo local"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "Festivo local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Carballo",
+   "provincia": "A Coruña",
+   "codigo_ine": "15019",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-24",
+     "nombre": "Fiestas patronales de San Juan Bautista"
+    },
+    {
+     "fecha": "2027-06-25",
+     "nombre": "Fiestas patronales de San Juan Bautista"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Cariño",
+   "provincia": "A Coruña",
+   "codigo_ine": "15901",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Fiesta del Carmen"
+    },
+    {
+     "fecha": "2027-08-24",
+     "nombre": "Fiesta local de Cariño"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Carnota",
+   "provincia": "A Coruña",
+   "codigo_ine": "15020",
+   "festivos_locales": [
+    {
+     "fecha": "2027-10-11",
+     "nombre": "Fiesta local de Carnota"
+    },
+    {
+     "fecha": "2027-12-07",
+     "nombre": "Fiesta local de Carnota"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Carral",
+   "provincia": "A Coruña",
+   "codigo_ine": "15021",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Virgen del Socorro"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Cartelle",
+   "provincia": "Ourense",
+   "codigo_ine": "32020",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-23",
+     "nombre": "Nuestra Señora del Mundil"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Castrelo de Miño",
+   "provincia": "Ourense",
+   "codigo_ine": "32022",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-05",
+     "nombre": "Virgen de las Nieves"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Castrelo do Val",
+   "provincia": "Ourense",
+   "codigo_ine": "32021",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-10",
+     "nombre": "Miércoles de Ceniza"
+    },
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Nuestra Señora de los Remedios"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Castro Caldelas",
+   "provincia": "Ourense",
+   "codigo_ine": "32023",
+   "festivos_locales": [
+    {
+     "fecha": "2027-01-20",
+     "nombre": "San Sebastián"
+    },
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Nuestra Señora de los Remedios"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Castro de Rei",
+   "provincia": "Lugo",
+   "codigo_ine": "27010",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-09",
+     "nombre": "Lunes siguiente a San Roque y Dulce Nombre de María"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Castroverde",
+   "provincia": "Lugo",
+   "codigo_ine": "27011",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-26",
+     "nombre": "Día posterior al Santiago Apóstol"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Catoira",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36010",
+   "festivos_locales": [
+    {
+     "fecha": "2027-08-02",
+     "nombre": "Fiesta local"
+    },
+    {
+     "fecha": "2027-08-09",
+     "nombre": "Fiesta local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Cedeira",
+   "provincia": "A Coruña",
+   "codigo_ine": "15022",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-26",
+     "nombre": "Santa Ana"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Cee",
+   "provincia": "A Coruña",
+   "codigo_ine": "15023",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-16",
+     "nombre": "Fiesta de San Adrián"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Celanova",
+   "provincia": "Ourense",
+   "codigo_ine": "32024",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-01",
+     "nombre": "San Rosendo"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Cenlle",
+   "provincia": "Ourense",
+   "codigo_ine": "32025",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Virgen del Carmen"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Cerceda",
+   "provincia": "A Coruña",
+   "codigo_ine": "15024",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Cerdedo-Cotobade",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36902",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-26",
+     "nombre": "Festividad del Ecce-Homo"
+    },
+    {
+     "fecha": "2027-08-23",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Cerdido",
+   "provincia": "A Coruña",
+   "codigo_ine": "15025",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Cervantes",
+   "provincia": "Lugo",
+   "codigo_ine": "27012",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-05-20",
+     "nombre": "Fiesta de los Remedios"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Cervo",
+   "provincia": "Lugo",
+   "codigo_ine": "27013",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Nuestra Señora del Carmen"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Chandrexa de Queixa",
+   "provincia": "Ourense",
+   "codigo_ine": "32029",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-06",
+     "nombre": "Lunes posterior a la fiesta del Cordero"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Chantada",
+   "provincia": "Lugo",
+   "codigo_ine": "27016",
+   "festivos_locales": [
+    {
+     "fecha": "2027-08-24",
+     "nombre": "Fiesta de la Empanada"
+    },
+    {
+     "fecha": "2027-10-18",
+     "nombre": "San Lucas"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Coirós",
+   "provincia": "A Coruña",
+   "codigo_ine": "15027",
+   "festivos_locales": [
+    {
+     "fecha": "2027-01-07",
+     "nombre": "San Julián"
+    },
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Coles",
+   "provincia": "Ourense",
+   "codigo_ine": "32026",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Corcubión",
+   "provincia": "A Coruña",
+   "codigo_ine": "15028",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-29",
+     "nombre": "San Pedro"
+    },
+    {
+     "fecha": "2027-07-16",
+     "nombre": "El Carmen"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Coristanco",
+   "provincia": "A Coruña",
+   "codigo_ine": "15029",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-12-10",
+     "nombre": "Santa Eulalia de Castro"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Cortegada",
+   "provincia": "Ourense",
+   "codigo_ine": "32027",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-09",
+     "nombre": "Previo a la romería de San Benito"
+    },
+    {
+     "fecha": "2027-07-26",
+     "nombre": "Santa Ana"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Cospeito",
+   "provincia": "Lugo",
+   "codigo_ine": "27015",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Nuestra Señora Virgen del Monte"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Covelo",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36013",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-24",
+     "nombre": "Fiesta local"
+    },
+    {
+     "fecha": "2027-10-11",
+     "nombre": "Fiesta de las Pascuillas"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Crecente",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36014",
+   "festivos_locales": [
+    {
+     "fecha": "2027-05-13",
+     "nombre": "Nuestra Señora de Fátima"
+    },
+    {
+     "fecha": "2027-06-29",
+     "nombre": "San Pedro"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Cualedro",
+   "provincia": "Ourense",
+   "codigo_ine": "32028",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-02-10",
+     "nombre": "Miércoles de Ceniza"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Culleredo",
+   "provincia": "A Coruña",
+   "codigo_ine": "15031",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Cuntis",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36015",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    },
+    {
+     "fecha": "2027-08-17",
+     "nombre": "Día de la Virgen del Carmen"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Curtis",
+   "provincia": "A Coruña",
+   "codigo_ine": "15032",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Día de la Virgen de los Remedios"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-03-26",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Dodro",
+   "provincia": "A Coruña",
+   "codigo_ine": "15033",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Lunes de Pascua"
+    },
+    {
+     "fecha": "2027-08-23",
+     "nombre": "Festividad de San Campio"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Dozón",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36016",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-19",
+     "nombre": "Lunes de la Virgen del Carmen; fiesta de O Castro"
+    },
+    {
+     "fecha": "2027-09-06",
+     "nombre": "Lunes de la Pena de Francia"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Dumbría",
+   "provincia": "A Coruña",
+   "codigo_ine": "15034",
+   "festivos_locales": [
+    {
+     "fecha": "2027-11-29",
+     "nombre": "San Sadurniño del Ézaro"
+    },
+    {
+     "fecha": "2027-12-10",
+     "nombre": "Fiesta de Santa Baia de Dumbría"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Entrimo",
+   "provincia": "Ourense",
+   "codigo_ine": "32030",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-02",
+     "nombre": "San Félix"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Esgos",
+   "provincia": "Ourense",
+   "codigo_ine": "32031",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Fene",
+   "provincia": "A Coruña",
+   "codigo_ine": "15035",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-10",
+     "nombre": "Miércoles de Ceniza"
+    },
+    {
+     "fecha": "2027-08-06",
+     "nombre": "San Salvador"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Ferrol",
+   "provincia": "A Coruña",
+   "codigo_ine": "15036",
+   "festivos_locales": [
+    {
+     "fecha": "2027-01-07",
+     "nombre": "San Xiao"
+    },
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Nuestra Señora de Chamorro"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-07",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Fisterra",
+   "provincia": "A Coruña",
+   "codigo_ine": "15037",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Lunes de Pascua"
+    },
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Fiesta local de Fisterra"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Folgoso do Courel",
+   "provincia": "Lugo",
+   "codigo_ine": "27017",
+   "festivos_locales": [
+    {
+     "fecha": "2027-08-19",
+     "nombre": "Festivo local"
+    },
+    {
+     "fecha": "2027-12-07",
+     "nombre": "Festivo local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Forcarei",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36018",
+   "festivos_locales": [
+    {
+     "fecha": "2027-08-30",
+     "nombre": "Lunes de los Dolores"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Fornelos de Montes",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36019",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Lunes de Pascua"
+    },
+    {
+     "fecha": "2027-08-10",
+     "nombre": "Fiestas de San Lorenzo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Foz",
+   "provincia": "Lugo",
+   "codigo_ine": "27019",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Fiesta del Carmen"
+    },
+    {
+     "fecha": "2027-08-10",
+     "nombre": "San Lorenzo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Frades",
+   "provincia": "A Coruña",
+   "codigo_ine": "15038",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "Fiesta de San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Friol",
+   "provincia": "Lugo",
+   "codigo_ine": "27020",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-12",
+     "nombre": "Lunes de Santa Isabel"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Gomesende",
+   "provincia": "Ourense",
+   "codigo_ine": "32033",
+   "festivos_locales": [
+    {
+     "fecha": "2027-05-06",
+     "nombre": "La Guía"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Gondomar",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36021",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Guitiriz",
+   "provincia": "Lugo",
+   "codigo_ine": "27022",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Guntín",
+   "provincia": "Lugo",
+   "codigo_ine": "27023",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-05",
+     "nombre": "Lunes de la fiesta"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Irixoa",
+   "provincia": "A Coruña",
+   "codigo_ine": "15039",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-10",
+     "nombre": "Día de San Lorenzo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Lalín",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36024",
+   "festivos_locales": [
+    {
+     "fecha": "2027-09-20",
+     "nombre": "Fiestas patronales de la Virgen de los Dolores"
+    },
+    {
+     "fecha": "2027-09-21",
+     "nombre": "Fiestas patronales de la Virgen de los Dolores"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-09-20",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Láncara",
+   "provincia": "Lugo",
+   "codigo_ine": "27026",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-23",
+     "nombre": "Lunes de San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Larouco",
+   "provincia": "Ourense",
+   "codigo_ine": "32038",
+   "festivos_locales": [
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Fiesta local"
+    },
+    {
+     "fecha": "2027-12-13",
+     "nombre": "Fiesta local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Laxe",
+   "provincia": "A Coruña",
+   "codigo_ine": "15040",
+   "festivos_locales": [
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    },
+    {
+     "fecha": "2027-08-17",
+     "nombre": "Fiesta local de Laxe"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Laza",
+   "provincia": "Ourense",
+   "codigo_ine": "32039",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-10",
+     "nombre": "Miércoles de Ceniza"
+    },
+    {
+     "fecha": "2027-05-03",
+     "nombre": "Santo Cristo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Leiro",
+   "provincia": "Ourense",
+   "codigo_ine": "32040",
+   "festivos_locales": [
+    {
+     "fecha": "2027-05-03",
+     "nombre": "Santa Cruz"
+    },
+    {
+     "fecha": "2027-06-29",
+     "nombre": "San Pedro"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Lobeira",
+   "provincia": "Ourense",
+   "codigo_ine": "32041",
+   "festivos_locales": [
+    {
+     "fecha": "2027-01-22",
+     "nombre": "San Vicente"
+    },
+    {
+     "fecha": "2027-09-08",
+     "nombre": "El Viso Pequeño"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Lobios",
+   "provincia": "Ourense",
+   "codigo_ine": "32042",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-12",
+     "nombre": "Fiesta del verano"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Lourenzá",
+   "provincia": "Lugo",
+   "codigo_ine": "27027",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-30",
+     "nombre": "Lunes del Conde Santo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Lousame",
+   "provincia": "A Coruña",
+   "codigo_ine": "15042",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-18",
+     "nombre": "Día de Zernadas de Castro"
+    },
+    {
+     "fecha": "2027-10-01",
+     "nombre": "San Roquiño"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Lugo",
+   "provincia": "Lugo",
+   "codigo_ine": "27028",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-10-05",
+     "nombre": "San Froilán"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Maceda",
+   "provincia": "Ourense",
+   "codigo_ine": "32043",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-10",
+     "nombre": "Fiestas patronales de Maceda"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Malpica de Bergantiños",
+   "provincia": "A Coruña",
+   "codigo_ine": "15043",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-20",
+     "nombre": "Fiesta del Mar"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Manzaneda",
+   "provincia": "Ourense",
+   "codigo_ine": "32044",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-09",
+     "nombre": "Virgen de las Nieves"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Mañón",
+   "provincia": "A Coruña",
+   "codigo_ine": "15044",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-06",
+     "nombre": "Fiesta de la Patrona"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Marín",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36026",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Festividad de la Virgen del Carmen"
+    },
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Festividad de la Virgen del Puerto"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Maside",
+   "provincia": "Ourense",
+   "codigo_ine": "32045",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-27",
+     "nombre": "San Victorio"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Mazaricos",
+   "provincia": "A Coruña",
+   "codigo_ine": "15045",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Meaño",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36027",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Lunes de Pascua"
+    },
+    {
+     "fecha": "2027-12-13",
+     "nombre": "Santa Lucía"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Meira",
+   "provincia": "Lugo",
+   "codigo_ine": "27029",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Meis",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36028",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Lunes de Pascua (Nuestra Señora de las Cabezas)"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Melide",
+   "provincia": "A Coruña",
+   "codigo_ine": "15046",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-29",
+     "nombre": "Día de San Pedro"
+    },
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Día del Carmen"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Melón",
+   "provincia": "Ourense",
+   "codigo_ine": "32046",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-05-03",
+     "nombre": "Santa Cruz"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Mesía",
+   "provincia": "A Coruña",
+   "codigo_ine": "15047",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Miño",
+   "provincia": "A Coruña",
+   "codigo_ine": "15048",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-29",
+     "nombre": "San Pedro"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Moaña",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36029",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Festividad del Carmen"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Moeche",
+   "provincia": "A Coruña",
+   "codigo_ine": "15049",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-04-23",
+     "nombre": "San Jorge"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Mondariz",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36030",
+   "festivos_locales": [
+    {
+     "fecha": "2027-05-18",
+     "nombre": "Día después de la festividad de A Franqueira"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "Fiestas Mondariz"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Mondariz-Balneario",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36031",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-11",
+     "nombre": "Día de la festividad Nuestra Señora de Lourdes"
+    },
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Festividad de la Virgen del Carmen"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Mondoñedo",
+   "provincia": "Lugo",
+   "codigo_ine": "27030",
+   "festivos_locales": [
+    {
+     "fecha": "2027-09-13",
+     "nombre": "Nuestra Señora de los Remedios"
+    },
+    {
+     "fecha": "2027-10-18",
+     "nombre": "Las San Lucas"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Monfero",
+   "provincia": "A Coruña",
+   "codigo_ine": "15050",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-08",
+     "nombre": "Lunes de Carnaval"
+    },
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Monforte de Lemos",
+   "provincia": "Lugo",
+   "codigo_ine": "27031",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-30",
+     "nombre": "Martes de Pascua"
+    },
+    {
+     "fecha": "2027-06-14",
+     "nombre": "San Antonio"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Montederramo",
+   "provincia": "Ourense",
+   "codigo_ine": "32049",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Monterrei",
+   "provincia": "Ourense",
+   "codigo_ine": "32050",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-26",
+     "nombre": "Fiesta local"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "Fiesta local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Monterroso",
+   "provincia": "Lugo",
+   "codigo_ine": "27032",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    },
+    {
+     "fecha": "2027-09-29",
+     "nombre": "San Miguel"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Moraña",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36032",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-19",
+     "nombre": "Santa Justa"
+    },
+    {
+     "fecha": "2027-12-13",
+     "nombre": "Santa Lucía"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Mos",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36033",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-14",
+     "nombre": "Fiesta de la Rosa"
+    },
+    {
+     "fecha": "2027-08-09",
+     "nombre": "San Mamede"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Mugardos",
+   "provincia": "A Coruña",
+   "codigo_ine": "15051",
+   "festivos_locales": [
+    {
+     "fecha": "2027-01-07",
+     "nombre": "Fiesta de Mugardos"
+    },
+    {
+     "fecha": "2027-05-18",
+     "nombre": "Voto de Chanteiro"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Muíños",
+   "provincia": "Ourense",
+   "codigo_ine": "32051",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Muras",
+   "provincia": "Lugo",
+   "codigo_ine": "27033",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-28",
+     "nombre": "San Pedro de Muras"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Muros",
+   "provincia": "A Coruña",
+   "codigo_ine": "15053",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-29",
+     "nombre": "Fiesta de San Pedro"
+    },
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Fiesta del Carmen"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Muxía",
+   "provincia": "A Coruña",
+   "codigo_ine": "15052",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Lunes de Pascua"
+    },
+    {
+     "fecha": "2027-09-13",
+     "nombre": "Lunes de la Barca"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Narón",
+   "provincia": "A Coruña",
+   "codigo_ine": "15054",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    },
+    {
+     "fecha": "2027-11-23",
+     "nombre": "Día de Narón"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Navia de Suarna",
+   "provincia": "Lugo",
+   "codigo_ine": "27034",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-20",
+     "nombre": "Virgen de los Dolores"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Neda",
+   "provincia": "A Coruña",
+   "codigo_ine": "15055",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Fiesta local de Neda"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Negreira",
+   "provincia": "A Coruña",
+   "codigo_ine": "15056",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-09",
+     "nombre": "San Cristóbal"
+    },
+    {
+     "fecha": "2027-09-20",
+     "nombre": "Santa Margarita"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Negueira de Muñiz",
+   "provincia": "Lugo",
+   "codigo_ine": "27035",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "Virgen de A Veiga"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Nigrán",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36035",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    },
+    {
+     "fecha": "2027-06-29",
+     "nombre": "San Pedro"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Nogueira de Ramuín",
+   "provincia": "Ourense",
+   "codigo_ine": "32052",
+   "festivos_locales": [
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Noia",
+   "provincia": "A Coruña",
+   "codigo_ine": "15057",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    },
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Fiesta de la Virgen del Carmen"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "O Barco de Valdeorras",
+   "provincia": "Ourense",
+   "codigo_ine": "32009",
+   "festivos_locales": [
+    {
+     "fecha": "2027-05-24",
+     "nombre": "Santa Rita"
+    },
+    {
+     "fecha": "2027-09-14",
+     "nombre": "Día del Cristo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "O Bolo",
+   "provincia": "Ourense",
+   "codigo_ine": "32015",
+   "festivos_locales": [
+    {
+     "fecha": "2027-08-16",
+     "nombre": "Fiesta local"
+    },
+    {
+     "fecha": "2027-12-13",
+     "nombre": "Fiesta local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "O Carballiño",
+   "provincia": "Ourense",
+   "codigo_ine": "32019",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-17",
+     "nombre": "San Cibrán"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "O Corgo",
+   "provincia": "Lugo",
+   "codigo_ine": "27014",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-10-05",
+     "nombre": "San Froilán"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "O Grove",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36022",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Festividad del Carmen"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "O Incio",
+   "provincia": "Lugo",
+   "codigo_ine": "27024",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "O Irixo",
+   "provincia": "Ourense",
+   "codigo_ine": "32035",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "O Páramo",
+   "provincia": "Lugo",
+   "codigo_ine": "27043",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-11",
+     "nombre": "Fiestas de la Primavera"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "O Pereiro de Aguiar",
+   "provincia": "Ourense",
+   "codigo_ine": "32058",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "O Pino",
+   "provincia": "A Coruña",
+   "codigo_ine": "15066",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-29",
+     "nombre": "San Pedro"
+    },
+    {
+     "fecha": "2027-07-22",
+     "nombre": "Nuestra Señora de la Magdalena"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "O Porriño",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36039",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-12",
+     "nombre": "San Benito"
+    },
+    {
+     "fecha": "2027-09-27",
+     "nombre": "Fiesta del Cristo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "O Rosal",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36048",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-26",
+     "nombre": "Santa Ana"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "O Saviñao",
+   "provincia": "Lugo",
+   "codigo_ine": "27058",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-03",
+     "nombre": "Fiestas patronales de Escairón"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "O Valadouro",
+   "provincia": "Lugo",
+   "codigo_ine": "27063",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-09",
+     "nombre": "Fiesta del Ocho"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "O Vicedo",
+   "provincia": "Lugo",
+   "codigo_ine": "27064",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-02",
+     "nombre": "San Esteban"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Oia",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36036",
+   "festivos_locales": [
+    {
+     "fecha": "2027-09-29",
+     "nombre": "Festividad de San Miguel"
+    },
+    {
+     "fecha": "2027-12-27",
+     "nombre": "Festividad de Santa Uxía"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Oímbra",
+   "provincia": "Ourense",
+   "codigo_ine": "32053",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-10",
+     "nombre": "Miércoles de Ceniza"
+    },
+    {
+     "fecha": "2027-07-26",
+     "nombre": "Santa Ana"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Oleiros",
+   "provincia": "A Coruña",
+   "codigo_ine": "15058",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Ordes",
+   "provincia": "A Coruña",
+   "codigo_ine": "15059",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Oroso",
+   "provincia": "A Coruña",
+   "codigo_ine": "15060",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-16",
+     "nombre": "Santa Eufemia"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Ortigueira",
+   "provincia": "A Coruña",
+   "codigo_ine": "15061",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-29",
+     "nombre": "Día de Santa Marta"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Os Blancos",
+   "provincia": "Ourense",
+   "codigo_ine": "32012",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-15",
+     "nombre": "Virgen de los Dolores"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Ourense",
+   "provincia": "Ourense",
+   "codigo_ine": "32054",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Ourol",
+   "provincia": "Lugo",
+   "codigo_ine": "27038",
+   "festivos_locales": [
+    {
+     "fecha": "2027-05-13",
+     "nombre": "Nuestra Señora de Fátima"
+    },
+    {
+     "fecha": "2027-08-23",
+     "nombre": "Lunes de Naseiro"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Outeiro de Rei",
+   "provincia": "Lugo",
+   "codigo_ine": "27039",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-05",
+     "nombre": "Lunes de Santa Isabel"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Outes",
+   "provincia": "A Coruña",
+   "codigo_ine": "15062",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-10",
+     "nombre": "Miércoles de Ceniza"
+    },
+    {
+     "fecha": "2027-09-29",
+     "nombre": "San Miguel"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Oza-Cesuras",
+   "provincia": "A Coruña",
+   "codigo_ine": "15902",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Paderne",
+   "provincia": "A Coruña",
+   "codigo_ine": "15064",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "Fiesta local de Paderne"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Paderne de Allariz",
+   "provincia": "Ourense",
+   "codigo_ine": "32055",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Padrenda",
+   "provincia": "Ourense",
+   "codigo_ine": "32056",
+   "festivos_locales": [
+    {
+     "fecha": "2027-01-15",
+     "nombre": "San Amaro"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Padrón",
+   "provincia": "A Coruña",
+   "codigo_ine": "15065",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Lunes de Pascua"
+    },
+    {
+     "fecha": "2027-05-06",
+     "nombre": "San Xoán do Raio"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Palas de Rei",
+   "provincia": "Lugo",
+   "codigo_ine": "27040",
+   "festivos_locales": [
+    {
+     "fecha": "2027-01-28",
+     "nombre": "San Tirso"
+    },
+    {
+     "fecha": "2027-09-14",
+     "nombre": "Ecce Homo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Pantón",
+   "provincia": "Lugo",
+   "codigo_ine": "27041",
+   "festivos_locales": [
+    {
+     "fecha": "2027-05-10",
+     "nombre": "Feria del Vino"
+    },
+    {
+     "fecha": "2027-08-23",
+     "nombre": "Santa María de Ferreira"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Parada de Sil",
+   "provincia": "Ourense",
+   "codigo_ine": "32057",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-31",
+     "nombre": "San Ramón"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Paradela",
+   "provincia": "Lugo",
+   "codigo_ine": "27042",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-29",
+     "nombre": "San Miguel"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Pazos de Borbén",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36037",
+   "festivos_locales": [
+    {
+     "fecha": "2027-01-15",
+     "nombre": "San Amaro"
+    },
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Lunes de Pascua"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Pedrafita do Cebreiro",
+   "provincia": "Lugo",
+   "codigo_ine": "27045",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-09",
+     "nombre": "Romería del Santo Milagro del Cebreiro"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Petín",
+   "provincia": "Ourense",
+   "codigo_ine": "32060",
+   "festivos_locales": [
+    {
+     "fecha": "2027-01-18",
+     "nombre": "San Antonio"
+    },
+    {
+     "fecha": "2027-07-26",
+     "nombre": "Santa Ana"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Piñor",
+   "provincia": "Ourense",
+   "codigo_ine": "32061",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Poio",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36041",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    },
+    {
+     "fecha": "2027-09-24",
+     "nombre": "Día de la Virgen de la Merced"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Pol",
+   "provincia": "Lugo",
+   "codigo_ine": "27046",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-24",
+     "nombre": "Fiesta del Emigrante"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Ponte Caldelas",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36043",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Lunes de Pascua"
+    },
+    {
+     "fecha": "2027-09-01",
+     "nombre": "Miércoles de la fiesta de los Dolores"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Ponteareas",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36042",
+   "festivos_locales": [
+    {
+     "fecha": "2027-05-31",
+     "nombre": "Lunes siguiente a la festividad del Corpus Christi"
+    },
+    {
+     "fecha": "2027-09-29",
+     "nombre": "Festividad de San Miguel Arcángel"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Ponteceso",
+   "provincia": "A Coruña",
+   "codigo_ine": "15068",
+   "festivos_locales": [
+    {
+     "fecha": "2027-09-08",
+     "nombre": "El Faro"
+    },
+    {
+     "fecha": "2027-09-13",
+     "nombre": "La Barquiña"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Pontecesures",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36044",
+   "festivos_locales": [
+    {
+     "fecha": "2027-01-07",
+     "nombre": "Fiesta de San Julián"
+    },
+    {
+     "fecha": "2027-07-05",
+     "nombre": "Lunes del Carmen"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Pontedeume",
+   "provincia": "A Coruña",
+   "codigo_ine": "15069",
+   "festivos_locales": [
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Fiesta de las Peras"
+    },
+    {
+     "fecha": "2027-09-10",
+     "nombre": "Fiesta de las Peras"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Pontedeva",
+   "provincia": "Ourense",
+   "codigo_ine": "32064",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-22",
+     "nombre": "Santa María de Magdalena"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Pontevedra",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36038",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-10",
+     "nombre": "Miércoles de Ceniza"
+    },
+    {
+     "fecha": "2027-03-29",
+     "nombre": "San Cibrán"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Porqueira",
+   "provincia": "Ourense",
+   "codigo_ine": "32062",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Virgen del Carmen"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Portas",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36040",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-03",
+     "nombre": "San Blas"
+    },
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Lunes de Pascua"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Porto do Son",
+   "provincia": "A Coruña",
+   "codigo_ine": "15071",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-08",
+     "nombre": "Lunes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-09",
+     "nombre": "Fiesta local de O Porto do Son"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Portomarín",
+   "provincia": "Lugo",
+   "codigo_ine": "27049",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-29",
+     "nombre": "San Pedro"
+    },
+    {
+     "fecha": "2027-09-06",
+     "nombre": "Santo Cristo de las Victorias"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Punxín",
+   "provincia": "Ourense",
+   "codigo_ine": "32065",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-04-05",
+     "nombre": "San Wintila"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Quintela de Leirado",
+   "provincia": "Ourense",
+   "codigo_ine": "32066",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-29",
+     "nombre": "San Pedro y San Pablo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Quiroga",
+   "provincia": "Lugo",
+   "codigo_ine": "27050",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Lunes de Pascua"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Rábade",
+   "provincia": "Lugo",
+   "codigo_ine": "27056",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-13",
+     "nombre": "Nuestra Señora de la Asunción"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Rairiz de Veiga",
+   "provincia": "Ourense",
+   "codigo_ine": "32067",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    },
+    {
+     "fecha": "2027-09-24",
+     "nombre": "Nuestra Señora de la Merced-Romería de la Saínza"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Ramirás",
+   "provincia": "Ourense",
+   "codigo_ine": "32068",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Redondela",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36045",
+   "festivos_locales": [
+    {
+     "fecha": "2027-04-05",
+     "nombre": "Lunes del Cristo"
+    },
+    {
+     "fecha": "2027-05-27",
+     "nombre": "Jueves de la Coca"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Rianxo",
+   "provincia": "A Coruña",
+   "codigo_ine": "15072",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-16",
+     "nombre": "Fiestas del Carmen"
+    },
+    {
+     "fecha": "2027-09-17",
+     "nombre": "Viernes de Guadalupe"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Ribadavia",
+   "provincia": "Ourense",
+   "codigo_ine": "32069",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Virgen del Portal"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Ribadeo",
+   "provincia": "Lugo",
+   "codigo_ine": "27051",
+   "festivos_locales": [
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    },
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Santa María del Campo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Ribadumia",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36046",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Lunes de Pascua"
+    },
+    {
+     "fecha": "2027-06-04",
+     "nombre": "Fiesta del Vino Tinto"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Ribas de Sil",
+   "provincia": "Lugo",
+   "codigo_ine": "27052",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Lunes de Pascua"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "Fiestas patronales"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Ribeira",
+   "provincia": "A Coruña",
+   "codigo_ine": "15073",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-24",
+     "nombre": "Festividad de la Dorna"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Ribeira de Piquín",
+   "provincia": "Lugo",
+   "codigo_ine": "27053",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-04-23",
+     "nombre": "San Jorge"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Riós",
+   "provincia": "Ourense",
+   "codigo_ine": "32071",
+   "festivos_locales": [
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    },
+    {
+     "fecha": "2027-09-15",
+     "nombre": "Romería de los Dolores"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Riotorto",
+   "provincia": "Lugo",
+   "codigo_ine": "27054",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-29",
+     "nombre": "San Pedro"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Rodeiro",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36047",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-14",
+     "nombre": "San Antonio"
+    },
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Nuestra Señora del Faro"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Rois",
+   "provincia": "A Coruña",
+   "codigo_ine": "15074",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Lunes de Pascua"
+    },
+    {
+     "fecha": "2027-05-15",
+     "nombre": "San Isidro Labrador"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Rubiá",
+   "provincia": "Ourense",
+   "codigo_ine": "32073",
+   "festivos_locales": [
+    {
+     "fecha": "2027-05-06",
+     "nombre": "La Ascensión"
+    },
+    {
+     "fecha": "2027-08-24",
+     "nombre": "San Bartolomé"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Sada",
+   "provincia": "A Coruña",
+   "codigo_ine": "15075",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "Fiesta de San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Salceda de Caselas",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36049",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-19",
+     "nombre": "Lunes del Cristo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Salvaterra de Miño",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36050",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-14",
+     "nombre": "Festividad Santísimo Cristo de la Victoria"
+    },
+    {
+     "fecha": "2027-08-10",
+     "nombre": "Festividad de San Lorenzo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Samos",
+   "provincia": "Lugo",
+   "codigo_ine": "27055",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-12",
+     "nombre": "Lunes de San Benito"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "San Amaro",
+   "provincia": "Ourense",
+   "codigo_ine": "32074",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-15",
+     "nombre": "Fiesta local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "San Cibrao das Viñas",
+   "provincia": "Ourense",
+   "codigo_ine": "32075",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "San Cristovo de Cea",
+   "provincia": "Ourense",
+   "codigo_ine": "32076",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-27",
+     "nombre": "Fiestas de la Saleta"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "San Sadurniño",
+   "provincia": "A Coruña",
+   "codigo_ine": "15076",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-02",
+     "nombre": "Festividad tradicional de Santa Isabel"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "San Xoán de Río",
+   "provincia": "Ourense",
+   "codigo_ine": "32070",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Sandiás",
+   "provincia": "Ourense",
+   "codigo_ine": "32077",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Lunes de Pascua"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Santa Comba",
+   "provincia": "A Coruña",
+   "codigo_ine": "15077",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    },
+    {
+     "fecha": "2027-06-29",
+     "nombre": "Festividad de San Pedro"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Santiago de Compostela",
+   "provincia": "A Coruña",
+   "codigo_ine": "15078",
+   "festivos_locales": [
+    {
+     "fecha": "2027-05-06",
+     "nombre": "Día de la Ascensión"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Santiso",
+   "provincia": "A Coruña",
+   "codigo_ine": "15079",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    },
+    {
+     "fecha": "2027-09-14",
+     "nombre": "Fiesta local de Santiso"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Sanxenxo",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36051",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Romería del Con"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-08-01",
+    "2027-08-16",
+    "2027-10-31",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Sarreaus",
+   "provincia": "Ourense",
+   "codigo_ine": "32078",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-08",
+     "nombre": "Lunes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-13",
+     "nombre": "Fiesta local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Sarria",
+   "provincia": "Lugo",
+   "codigo_ine": "27057",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    },
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Virgen de los Remedios"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Silleda",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36052",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-09",
+     "nombre": "Fiesta del Lacón"
+    },
+    {
+     "fecha": "2027-08-23",
+     "nombre": "Fiesta de la Empanada"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Sober",
+   "provincia": "Lugo",
+   "codigo_ine": "27059",
+   "festivos_locales": [
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Romería de Cadeiras"
+    },
+    {
+     "fecha": "2027-09-20",
+     "nombre": "Fiesta del Carmen de Sober"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Sobrado",
+   "provincia": "A Coruña",
+   "codigo_ine": "15080",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-29",
+     "nombre": "San Pedro"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Soutomaior",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36053",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Lunes de Pascua"
+    },
+    {
+     "fecha": "2027-08-06",
+     "nombre": "Fiesta del Patrón"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Taboada",
+   "provincia": "Lugo",
+   "codigo_ine": "27060",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-09",
+     "nombre": "Fiestas de la villa"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Taboadela",
+   "provincia": "Ourense",
+   "codigo_ine": "32079",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín de Tours"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Teo",
+   "provincia": "A Coruña",
+   "codigo_ine": "15082",
+   "festivos_locales": [
+    {
+     "fecha": "2027-05-06",
+     "nombre": "La Ascensión"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Toén",
+   "provincia": "Ourense",
+   "codigo_ine": "32081",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Tomiño",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36054",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-13",
+     "nombre": "Lunes del Alivio"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Toques",
+   "provincia": "A Coruña",
+   "codigo_ine": "15083",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-09-02",
+     "nombre": "Día de San Antolín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Tordoia",
+   "provincia": "A Coruña",
+   "codigo_ine": "15084",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Touro",
+   "provincia": "A Coruña",
+   "codigo_ine": "15085",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Lunes de Pascua"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Trabada",
+   "provincia": "Lugo",
+   "codigo_ine": "27061",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "Festivo local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Trasmiras",
+   "provincia": "Ourense",
+   "codigo_ine": "32082",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Trazo",
+   "provincia": "A Coruña",
+   "codigo_ine": "15086",
+   "festivos_locales": [
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    },
+    {
+     "fecha": "2027-09-21",
+     "nombre": "Festividad del San Mateo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Triacastela",
+   "provincia": "Lugo",
+   "codigo_ine": "27062",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-17",
+     "nombre": "Festivo local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Tui",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36055",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-04-05",
+     "nombre": "Lunes de San Telmo"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Val do Dubra",
+   "provincia": "A Coruña",
+   "codigo_ine": "15088",
+   "festivos_locales": [
+    {
+     "fecha": "2027-05-06",
+     "nombre": "Día de la Ascensión"
+    },
+    {
+     "fecha": "2027-08-06",
+     "nombre": "Fiesta del Emigrante"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Valdoviño",
+   "provincia": "A Coruña",
+   "codigo_ine": "15087",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-24",
+     "nombre": "San Juan"
+    },
+    {
+     "fecha": "2027-08-17",
+     "nombre": "Día de San Mamede"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Valga",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36056",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-26",
+     "nombre": "Festividad de Santa Ana"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "Festividad de San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Vedra",
+   "provincia": "A Coruña",
+   "codigo_ine": "15089",
+   "festivos_locales": [
+    {
+     "fecha": "2027-09-20",
+     "nombre": "Día del Patio"
+    },
+    {
+     "fecha": "2027-12-10",
+     "nombre": "Santa Baia"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Verea",
+   "provincia": "Ourense",
+   "codigo_ine": "32084",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-12-07",
+     "nombre": "Fiesta local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Verín",
+   "provincia": "Ourense",
+   "codigo_ine": "32085",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-10",
+     "nombre": "Miércoles de Ceniza"
+    },
+    {
+     "fecha": "2027-09-08",
+     "nombre": "Nuestra Señora de los Remedios"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Viana do Bolo",
+   "provincia": "Ourense",
+   "codigo_ine": "32086",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-10",
+     "nombre": "Miércoles de Ceniza"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "Fiesta local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Vigo",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36057",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Traslado de la Reconquista"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Vila de Cruces",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36059",
+   "festivos_locales": [
+    {
+     "fecha": "2027-08-09",
+     "nombre": "Festividad de Nuestra Señora de la Piedad"
+    },
+    {
+     "fecha": "2027-08-10",
+     "nombre": "Festividad de Nuestra Señora de la Piedad"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Vilaboa",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36058",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Vilagarcía de Arousa",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36060",
+   "festivos_locales": [
+    {
+     "fecha": "2027-05-22",
+     "nombre": "Festividad de Santa Rita"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "Festividad de San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Vilalba",
+   "provincia": "Lugo",
+   "codigo_ine": "27065",
+   "festivos_locales": [
+    {
+     "fecha": "2027-08-31",
+     "nombre": "San Ramón, Día del Patrón de Vilalba"
+    },
+    {
+     "fecha": "2027-09-01",
+     "nombre": "Santa María, día de la patrona de Vilalba"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Vilamarín",
+   "provincia": "Ourense",
+   "codigo_ine": "32087",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Vilamartín de Valdeorras",
+   "provincia": "Ourense",
+   "codigo_ine": "32088",
+   "festivos_locales": [
+    {
+     "fecha": "2027-04-23",
+     "nombre": "San Jorge"
+    },
+    {
+     "fecha": "2027-07-22",
+     "nombre": "Santa María Magdalena"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Vilanova de Arousa",
+   "provincia": "Pontevedra",
+   "codigo_ine": "36061",
+   "festivos_locales": [
+    {
+     "fecha": "2027-01-15",
+     "nombre": "San Mauro"
+    },
+    {
+     "fecha": "2027-09-16",
+     "nombre": "San Cibrán"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Vilar de Barrio",
+   "provincia": "Ourense",
+   "codigo_ine": "32089",
+   "festivos_locales": [
+    {
+     "fecha": "2027-06-14",
+     "nombre": "Fiesta local"
+    },
+    {
+     "fecha": "2027-08-02",
+     "nombre": "Fiesta local"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Vilar de Santos",
+   "provincia": "Ourense",
+   "codigo_ine": "32090",
+   "festivos_locales": [
+    {
+     "fecha": "2027-03-29",
+     "nombre": "Lunes de Pascua"
+    },
+    {
+     "fecha": "2027-08-05",
+     "nombre": "Virgen de las Nieves"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Vilardevós",
+   "provincia": "Ourense",
+   "codigo_ine": "32091",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-10",
+     "nombre": "Miércoles de Ceniza"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Vilariño de Conso",
+   "provincia": "Ourense",
+   "codigo_ine": "32092",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-08",
+     "nombre": "Lunes de Carnaval"
+    },
+    {
+     "fecha": "2027-11-11",
+     "nombre": "San Martín"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Vilarmaior",
+   "provincia": "A Coruña",
+   "codigo_ine": "15091",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-08",
+     "nombre": "Lunes de Carnaval"
+    },
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Vilasantar",
+   "provincia": "A Coruña",
+   "codigo_ine": "15090",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-13",
+     "nombre": "San Ponciano y San Hipólito"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Vimianzo",
+   "provincia": "A Coruña",
+   "codigo_ine": "15092",
+   "festivos_locales": [
+    {
+     "fecha": "2027-01-22",
+     "nombre": "San Vicente"
+    },
+    {
+     "fecha": "2027-08-09",
+     "nombre": "Fiestas del verano"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Viveiro",
+   "provincia": "Lugo",
+   "codigo_ine": "27066",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Xermade",
+   "provincia": "Lugo",
+   "codigo_ine": "27021",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-09",
+     "nombre": "Lunes de Santa María"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Xinzo de Limia",
+   "provincia": "Ourense",
+   "codigo_ine": "32032",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-19",
+     "nombre": "Fiestas de Santa Marina"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Xove",
+   "provincia": "Lugo",
+   "codigo_ine": "27025",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-08-30",
+     "nombre": "Fiestas patronales"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Xunqueira de Ambía",
+   "provincia": "Ourense",
+   "codigo_ine": "32036",
+   "festivos_locales": [
+    {
+     "fecha": "2027-04-29",
+     "nombre": "San Pedro"
+    },
+    {
+     "fecha": "2027-08-16",
+     "nombre": "San Roque"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Xunqueira de Espadanedo",
+   "provincia": "Ourense",
+   "codigo_ine": "32037",
+   "festivos_locales": [
+    {
+     "fecha": "2027-02-09",
+     "nombre": "Martes de Carnaval"
+    },
+    {
+     "fecha": "2027-07-05",
+     "nombre": "Lunes de las fiestas patronales en la honra de Santa Isabel"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  },
+  {
+   "concello": "Zas",
+   "provincia": "A Coruña",
+   "codigo_ine": "15093",
+   "festivos_locales": [
+    {
+     "fecha": "2027-07-16",
+     "nombre": "El Carmen de Zas"
+    },
+    {
+     "fecha": "2027-07-26",
+     "nombre": "Santa Margarita de O Muíño"
+    }
+   ],
+   "apertura_comercio": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-03-25",
+    "2027-06-27",
+    "2027-10-31",
+    "2027-11-28",
+    "2027-12-05",
+    "2027-12-12",
+    "2027-12-19",
+    "2027-12-26"
+   ]
+  }
+ ]
+}
