@@ -12,6 +12,16 @@ Los festivos de 2027 de cada concello de Galicia (12 comunes y dos locales) y lo
 | [`2027/calendario-laboral-galicia-2027.json`](2027/calendario-laboral-galicia-2027.json) | Lo mismo, más los 12 festivos comunes |
 | [`2027/ics/`](2027/ics) | 313 calendarios, uno por concello, para Google Calendar, Apple Calendar u Outlook |
 
+## Para ponerlo en una web
+
+Los festivos de cualquier concello, con los días en que puede abrir el comercio, en una línea de HTML. Sin cookies ni scripts:
+
+```html
+<iframe src="https://actiondev.es/galicia/calendario-laboral/vigo.html" title="Festivos de Vigo" width="100%" height="700" style="border:0" loading="lazy"></iframe>
+```
+
+Cambia `vigo` por otro concello (`a-coruna`, `redondela`…): es el nombre de su archivo en [`2027/ics/`](2027/ics). El buscador de [la página](https://actiondev.es/galicia/calendario-laboral) te da la línea ya hecha.
+
 ## Festivos locales de las ciudades
 
 | Concello | Primer festivo local | Segundo festivo local |
